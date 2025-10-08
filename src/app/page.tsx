@@ -23,7 +23,8 @@ export default function Home() {
         </div>
 
         <h1 className="text-4xl font-bold text-white mb-4">
-          Hello, I'm <span className="text-teal-300">Pavithra</span>
+          Hello, I&apos;m sss
+ <span className="text-teal-300">Pavithra</span>
         </h1>
         <p className="text-lg text-gray-200 mb-6">
           A passionate <span className="text-pink-400">Web Developer</span> building responsive and modern websites.
